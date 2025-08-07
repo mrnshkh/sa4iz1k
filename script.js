@@ -1,3 +1,5 @@
+
+  // WOW тексты (появление по таймеру)
   const tagline = document.querySelector('.tagline');
   if (tagline) {
     const wowTexts = [

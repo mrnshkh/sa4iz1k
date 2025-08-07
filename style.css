@@ -8,19 +8,30 @@
 body {
   font-family: 'Segoe UI', sans-serif;
   color: white;
-  background: #000;
+  background: linear-gradient(to right, #0d47a1, #d32f2f);
   overflow-x: hidden;
   position: relative;
   min-height: 100vh;
+}body {
+  perspective: 1px;
+  overflow-x: hidden;
+  transform-style: preserve-3d;
+}
+.city-background {
+  transform: translateZ(-0.5px) scale(2);
+  will-change: transform;
 }
 
+
+
 .city-background {
-  background: url('nyc-night.jpg') no-repeat center center/cover;
+  background: url('nyc-spiderman-bg.jpg') no-repeat center center / cover;
   position: fixed;
   width: 100%;
   height: 100%;
   z-index: -3;
-  filter: brightness(0.3) contrast(1.1);
+  filter: brightness(.5);
+  transform: scale(1.1);
 }
 
 .spider-web-overlay {
@@ -62,7 +73,7 @@ body {
 
 .links a {
   font-size: 1.2rem;
-  color: #0ff;
+  color: rgb(0, 38, 255);
   text-decoration: none;
   transition: all 0.3s ease;
 }
@@ -137,4 +148,25 @@ body {
   .spiderman-intro {
     flex-direction: column;
   }
+}
+.spiderman-figure2 img {
+  max-width: 250px;
+  filter: drop-shadow(0 0 10px #0400ff);
+  animation: float 3s ease-in-out infinite;
+}
+#blue{
+    color: rgb(0, 0, 255);
+}
+a {
+    text-decoration: none;
+}
+.spiderman-figure3 img{
+  max-width: 250px;
+  filter: drop-shadow(0 0 10px #cc00ff);
+  animation: float 3s ease-in-out infinite;
+}
+.spiderman-figure4 img{
+  max-width: 250px;
+  filter: drop-shadow(0 0 10px #00ff22);
+  animation: float 3s ease-in-out infinite;
 }
